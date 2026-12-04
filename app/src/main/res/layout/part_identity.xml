@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Section" android:text="@string/section_identity" />
+    <View style="@style/Rule" />
+
+    <TextView style="@style/Label" android:labelFor="@+id/etName" android:text="@string/label_name" />
+    <EditText
+        android:id="@+id/etName"
+        style="@style/Field"
+        android:hint="@string/hint_name"
+        android:importantForAutofill="no"
+        android:inputType="textPersonName|textCapWords" />
+
+    <TextView style="@style/Label" android:labelFor="@+id/etEmail" android:text="@string/label_email" />
+    <EditText
+        android:id="@+id/etEmail"
+        style="@style/Field"
+        android:hint="@string/hint_email"
+        android:importantForAutofill="no"
+        android:inputType="textEmailAddress" />
+
+    <TextView style="@style/Section" android:text="@string/section_studies" />
+    <View style="@style/Rule" />
+
+    <TextView style="@style/Label" android:labelFor="@+id/spProgram" android:text="@string/label_program" />
+    <Spinner
+        android:id="@+id/spProgram"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_spinner" />
+
+    <TextView style="@style/Label" android:text="@string/label_level" />
+    <RadioGroup
+        android:id="@+id/rgLevel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbYear1"
+            style="@style/Choice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/year_1" />
+
+        <RadioButton
+            android:id="@+id/rbYear2"
+            style="@style/Choice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="@string/year_2" />
+
+        <RadioButton
+            android:id="@+id/rbYear3"
+            style="@style/Choice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="@string/year_3" />
+    </RadioGroup>
+</LinearLayout>

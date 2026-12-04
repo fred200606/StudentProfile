@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvCompletion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:textColor="@color/ink" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp">
+
+        <ProgressBar
+            android:id="@+id/progressCompletion"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/bg_progress" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="noHideDescendants"
+            android:orientation="horizontal">
+
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <View android:layout_width="2dp" android:layout_height="match_parent" android:background="@color/ink" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <View android:layout_width="2dp" android:layout_height="match_parent" android:background="@color/ink" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            <View android:layout_width="2dp" android:layout_height="match_parent" android:background="@color/ink" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnSave"
+            style="@style/SlipButton.Primary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_save" />
+
+        <Button
+            android:id="@+id/btnClear"
+            style="@style/SlipButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="@string/btn_clear" />
+
+        <Button
+            android:id="@+id/btnViewList"
+            style="@style/SlipButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="@string/btn_saved" />
+    </LinearLayout>
+</LinearLayout>

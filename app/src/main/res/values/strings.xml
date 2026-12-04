@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProfileLab</string>
+    <string name="title_form">Student Profile</string>
+    <string name="subtitle_form">Fill in the form below</string>
+    <string name="cd_avatar">Profile avatar</string>
+
+    <string name="section_identity">01 / Identity</string>
+    <string name="section_studies">02 / Studies</string>
+    <string name="section_interests">03 / Interests</string>
+    <string name="section_preferences">04 / Preferences</string>
+
+    <string name="label_name">Full name</string>
+    <string name="hint_name">e.g. Juan Dela Cruz</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">name@example.com</string>
+    <string name="label_program">Program</string>
+    <string name="label_level">Year level</string>
+    <string name="year_1">Year 1</string>
+    <string name="year_2">Year 2</string>
+    <string name="year_3">Year 3</string>
+    <string name="interest_java">Java</string>
+    <string name="interest_kotlin">Kotlin</string>
+    <string name="interest_ui">UI Design</string>
+    <string name="notifications_on">Notifications: ON</string>
+    <string name="notifications_off">Notifications: OFF</string>
+    <string name="label_experience">Experience level</string>
+    <string name="experience_value">%1$d / 10</string>
+    <string name="completion_value">Form completion: %1$d%%</string>
+
+    <string name="btn_save">Save</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_saved">Saved</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_back">Back to form</string>
+
+    <string name="error_name">Name is required</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_level">Please choose a year level</string>
+    <string name="error_interest">Pick at least one interest</string>
+    <string name="toast_saved">Profile saved!</string>
+    <string name="stamp_filed">FILED</string>
+
+    <string name="title_list">Saved Profiles</string>
+    <string name="empty_list">No profiles saved yet.</string>
+    <string name="item_details">%1$s | %2$s | Experience %3$d/10 | Notifications %4$s</string>
+    <string name="item_interests">Interests: %1$s</string>
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+    <string name="toast_profile">%1$s, %2$s\n%3$s, %4$s, %5$d/10, alerts %6$s, %7$s</string>
+
+    <string-array name="programs">
+        <item>BSIT</item>
+        <item>BSCS</item>
+        <item>BSIS</item>
+        <item>BSCpE</item>
+    </string-array>
+</resources>

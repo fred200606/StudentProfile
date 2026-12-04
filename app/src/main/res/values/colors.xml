@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#EDEFEA</color>
+    <color name="sheet">#FFFFFF</color>
+    <color name="ink">#14211D</color>
+    <color name="muted">#5C6A65</color>
+    <color name="signal">#F0542B</color>
+    <color name="highlight">#D8F25A</color>
+</resources>
